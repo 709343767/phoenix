@@ -115,7 +115,7 @@ Phoenix 提供三个版本：**开源版（1.x）**、**商用版（2.x）** 和
 
 开源版由客户端 SDK 与三个可独立部署的进程组成：`phoenix-client`（嵌入业务应用）采集服务器、JVM 和业务埋点数据；`phoenix-agent` 作为可选的数据中转代理，可部署在跳板机以打通网络隔离；`phoenix-server` 负责数据处理、监控任务与告警；`phoenix-ui` 提供 Web 管理界面。各组件默认通过 HTTP 通信，支持集群部署。
 
-![系统架构图](doc/系统架构图.png)
+![系统架构图](doc/系统架构图(3.x).webp)
 
 ## 🛠️ 技术栈
 
@@ -203,7 +203,7 @@ Maven Central 最新稳定版本：**1.2.7.RELEASE**（当前源码迭代版本�
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-core</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 
@@ -212,7 +212,7 @@ Maven Central 最新稳定版本：**1.2.7.RELEASE**（当前源码迭代版本�
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-spring-boot-starter</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 
@@ -221,7 +221,7 @@ Maven Central 最新稳定版本：**1.2.7.RELEASE**（当前源码迭代版本�
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-spring-mvc-integrator</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 

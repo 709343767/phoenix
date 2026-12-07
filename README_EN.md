@@ -115,7 +115,7 @@ Phoenix offers three editions: **Open Source (1.x)**, **Commercial (2.x)**, and 
 
 The open source edition consists of a client SDK and three independently deployable processes: `phoenix-client` (embedded in business applications) collects server, JVM, and business instrumentation data; `phoenix-agent` is an optional data relay proxy that can be deployed on a jump server to bridge network isolation; `phoenix-server` handles data processing, monitoring jobs, and alerting; `phoenix-ui` provides the web management interface. All components communicate over HTTP by default and support clustered deployment.
 
-![System Architecture](doc/系统架构图.png)
+![System Architecture](doc/系统架构图(3.x).webp)
 
 ## 🛠️ Tech Stack
 
@@ -203,7 +203,7 @@ Latest stable version on Maven Central: **1.2.7.RELEASE** (current source iterat
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-core</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 
@@ -212,7 +212,7 @@ Latest stable version on Maven Central: **1.2.7.RELEASE** (current source iterat
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-spring-boot-starter</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 
@@ -221,7 +221,7 @@ Latest stable version on Maven Central: **1.2.7.RELEASE** (current source iterat
 <dependency>
     <groupId>com.gitee.pifeng</groupId>
     <artifactId>phoenix-client-spring-mvc-integrator</artifactId>
-    <version>1.2.7.RELEASE</version>
+    <version>1.2.7.RELEASE-CR1</version>
 </dependency>
 ```
 
