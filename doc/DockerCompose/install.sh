@@ -5,7 +5,7 @@ set -e
 # ==============================
 # 配置区（可根据需要调整）
 # ==============================
-COMPOSE_FILE_URL="https://gitee.com/monitoring-platform/phoenix/raw/master/doc/DockerCompose/docker-compose.1.2.7.RELEASE.yml"
+COMPOSE_FILE_URL="https://gitee.com/monitoring-platform/phoenix/raw/master/doc/DockerCompose/docker-compose.1.2.7.RELEASE-CR1.yml"
 HOST_DATA_DIR="/data/phoenix"
 LOCAL_COMPOSE_FILE="${HOST_DATA_DIR}/docker-compose.yml"
 
