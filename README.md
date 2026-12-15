@@ -53,7 +53,7 @@
 
 Phoenix 已通过 **GitCode G-Star 毕业项目认证**。
 
-<img src="doc/其它/Phoenix GitCode G-Star 毕业项目认证.jpg" alt="G-Star认证" width="500"/>
+![G-Star认证](doc/%E5%85%B6%E5%AE%83/Phoenix%20GitCode%20G-Star%20%E6%AF%95%E4%B8%9A%E9%A1%B9%E7%9B%AE%E8%AE%A4%E8%AF%81.jpg)
 
 ## ✨ 核心特性
 
@@ -343,7 +343,7 @@ Maven Central 最新稳定版本：**1.2.7.RELEASE**（当前源码迭代版本�
 
 👉 扫码关注微信公众号，获取更多技术干货
 
-<img src="doc/其它/wx_gzh.jpg" width="300" />
+![微信公众号](doc/%E5%85%B6%E5%AE%83/wx_gzh.jpg)
 
 ## 🖥️ 在线演示
 
@@ -384,7 +384,7 @@ Maven Central 最新稳定版本：**1.2.7.RELEASE**（当前源码迭代版本�
 
 如果 Phoenix 对你有帮助，欢迎捐赠支持项目持续发展！
 
-<img src="doc/其它/donate.jpg" alt="捐赠" width="400"/>
+![捐赠](doc/%E5%85%B6%E5%AE%83/donate.jpg)
 
 ## ⭐ Star 历史
 

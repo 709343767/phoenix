@@ -53,7 +53,7 @@
 
 Phoenix has passed the **GitCode G-Star Graduation Project Certification**.
 
-<img src="doc/其它/Phoenix GitCode G-Star 毕业项目认证.jpg" alt="G-Star Certification" width="500"/>
+![G-Star Certification](doc/%E5%85%B6%E5%AE%83/Phoenix%20GitCode%20G-Star%20%E6%AF%95%E4%B8%9A%E9%A1%B9%E7%9B%AE%E8%AE%A4%E8%AF%81.jpg)
 
 ## ✨ Key Features
 
@@ -343,7 +343,7 @@ Over **60+** in-depth technical articles (continuously updated), covering archit
 
 👉 Scan to follow the WeChat Official Account for more technical content
 
-<img src="doc/其它/wx_gzh.jpg" width="300" />
+![WeChat Official Account](doc/%E5%85%B6%E5%AE%83/wx_gzh.jpg)
 
 ## 🖥️ Live Demo
 
@@ -384,7 +384,7 @@ This project is open-sourced under the [GPLv3](https://www.gnu.org/licenses/gpl-
 
 If Phoenix has been helpful to you, feel free to donate to support the project's continued development!
 
-<img src="doc/其它/donate.jpg" alt="Donate" width="400"/>
+![Donate](doc/%E5%85%B6%E5%AE%83/donate.jpg)
 
 ## ⭐ Star History
 
